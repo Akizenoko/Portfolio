@@ -1,0 +1,310 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    scroll-behavior:smooth;
+}
+body{
+    background-color: antiquewhite;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+nav li{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+nav ul{
+    padding: 0;
+    font-family: "Lexend", sans-serif;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+    font-size: 17px;
+}
+
+nav ul:hover{
+    color: rgb(202, 49, 49);
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid rgb(4, 33, 56);
+    padding: 10px 20px;
+    backdrop-filter: blur(20px);
+    top: 0px;
+    z-index: 5;
+    position: fixed;
+    color: rgb(4, 33, 56);
+}
+
+nav h1{
+    color: rgb(202, 49, 49);
+    font-family: "Lexend", sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    margin: 0;
+}
+
+nav button{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgb(252, 170, 156);
+    color: rgb(4, 33, 56);
+    font-family: "Lexend", sans-serif;
+    font-weight: 900;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid black;
+}
+
+nav button:hover{
+    background-color: rgb(4, 33, 56);
+    color: rgb(252, 170, 156);
+}
+
+#backToTop{
+    color: rgb(252, 170, 156);
+    background-color: rgb(4, 33, 56);
+    font-size: 20px;
+    border-radius: 50%;
+    padding: 20px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+/*HEADER*/
+
+#Header{
+    padding: 60px 0px;
+}
+
+#headerContainer{
+    margin: 20px;
+    padding: 20px 85px 85px 85px;
+    flex-direction: column;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    background-color: rgb(252, 170, 156);
+    border: 3px solid black;
+}
+
+#headerContainer > p{
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 2px 2px black;
+    font-size: 25px;
+    font-family: 'Lexend', sans-serif;
+    font-weight: 200;
+    z-index: 2;
+    width: 900px;
+    text-align: center;
+}
+
+
+#headerContainer > h1{
+    margin: 0;
+    color: rgb(202, 49, 49);
+    font-family: "Bebas Neue", sans-serif;
+    text-align: center;
+    font-size: 230px;
+    word-spacing: 100px;
+    letter-spacing: 5px;
+    animation: Myname 7.0s ease-in-out infinite;
+}
+
+@keyframes Myname {
+    0%{transform: translateY(0px);}
+    50%{transform: translateY(30px);}
+    100%{transform: translateY(0px);}
+}
+
+#headerContainer .marquee{
+    z-index: 2;
+    overflow: hidden;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto 0;
+}
+
+#headerContainer .marquee__inner{
+    display: flex;
+    width: max-content;
+    animation: marquee 18s linear infinite;
+}
+
+#headerContainer .marquee__segment{
+    display: flex;
+    gap: 10px;
+}
+
+#headerContainer .marquee__item{
+    font-size: 50px;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(4, 33, 56);
+    font-family: "Bebas Neue", sans-serif;
+}
+
+@keyframes marquee{
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+#headerContainer > img{
+    z-index: 1;
+    transform: translate(25px,-27px);
+    position:absolute;
+    width: 450px;
+}
+
+/*SKILLS*/
+
+#skills{
+    padding: 60px 50px 50px 50px;
+}
+
+#skills > h1{
+    color: rgb(4, 33, 56);
+    font-family: "Lexend", sans-serif;
+    font-weight: 900;
+    text-align: center;
+    font-size: 70px;
+    margin: 50px 0px 50px 0px;
+}
+
+#stack{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin: 20px;
+}
+
+.techStacks{
+    border-top: 10px solid rgb(202, 49, 49);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    background-color: rgb(4, 33, 56);
+    width: 300px;
+    padding: 30px 30px 70px 30px;
+    list-style: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.techStacks:hover{
+    border-top: 10px solid rgb(252, 170, 156);
+    transform: translateY(-15px);
+    background-color: rgba(4, 33, 56, 0.932);
+}
+
+.techStacks li{
+    font-family: 'Lexend', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.techStacks ul{
+    color: white;
+    transition: all 0.2s ease-in-out;
+    font-size: 18px;
+}
+
+.techStacks ul:hover{
+    color: rgb(252, 170, 156);
+}
+
+.techStacks h1{
+    font-size: 40px;
+    font-weight: 100;
+    font-family: "Bebas Neue", sans-serif;
+    color: rgb(252, 170, 156);
+}
+
+/*ABOUT*/
+
+#aboutMeSection{
+    margin: 20px 20px;
+    padding: 100px 50px;
+}
+
+#aboutMe{
+    margin: 50px 0px;
+    width: 600px;
+}
+
+#infoAboutMe{
+    display: flex;
+    justify-content: space-around;
+}
+
+#aboutMe > h1{
+    color: rgb(202, 49, 49);
+    font-family: "Lexend", sans-serif;
+    font-size: 100px;
+    margin: 0px;
+    font-weight: 900;
+}
+
+#aboutMe > p{
+    font-family: "Roboto", sans-serif;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#aboutMeImages{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.Myimages{
+    border-left: 10px solid rgb(4, 33, 56);
+    width: 250px;
+    height: 450px;
+    transition: all 0.35s ease-out;
+    background-color: black;
+}
+
+#img1{
+    background-image: url(Assets/Images/Messenger_creation_E305713C-EF45-4295-8B74-C7998106B98B.jpg);
+    background-position:center;
+    background-size: 600px;
+    background-repeat: no-repeat;
+}
+
+#img2{
+    background-image: url(Assets/Images/received_1718700809553904.jpg);
+    background-position:center;
+    background-size: 600px;
+    background-repeat: no-repeat;
+}
+
+#img3{
+    background-image: url(Assets/Images/received_993387056527542.jpg);
+    background-position:center;
+    background-size: 600px;
+    background-repeat: no-repeat;
+}
+
+.Myimages:hover{
+    width: 565px;
+    border-color: rgb(202, 49, 49);
+}
+
+footer{
+    height: 2000px ;
+}
